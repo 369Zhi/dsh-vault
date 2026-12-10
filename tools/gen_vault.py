@@ -121,8 +121,11 @@ def skill_meta(d):
     """从 SKILL.md 全文抓 name/description；缺 description 时取正文首个非空行。"""
     name, desc = d.name, ""
     f = d / "SKILL.md"
-    if f.exists():
-        t = f.read_text(encoding="utf-8", errors="ignore")
+    try:
+        t = f.read_text(encoding="utf-8", errors="ignore") if f.exists() else ""
+    except OSError:
+        t = ""  # 权限不足/坏链接：当作无描述，继续跑
+    if t:
         n = re.search(r"^name:\s*(.+)$", t, re.M)
         dsc = re.search(r"^description:\s*(.+)$", t, re.M)
         if n: name = n.group(1).strip().strip('"\'')
@@ -390,13 +393,16 @@ links: ["01-工作区/工作区总览"]
     def collect(root):
         out, bundles = [], []
         for d in sorted(root.iterdir()):
-            if not d.is_dir(): continue
-            if (d / "SKILL.md").exists():
-                out.append(d)
-            else:
-                nested = [x for x in sorted(d.iterdir()) if x.is_dir() and (x / "SKILL.md").exists()]
-                if nested: bundles.append(d)
-                out.extend(nested)
+            try:
+                if not d.is_dir(): continue
+                if (d / "SKILL.md").exists():
+                    out.append(d)
+                else:
+                    nested = [x for x in sorted(d.iterdir()) if x.is_dir() and (x / "SKILL.md").exists()]
+                    if nested: bundles.append(d)
+                    out.extend(nested)
+            except OSError as exc:  # junction 断链 / ACL 拒绝：跳过并留痕
+                print(f"skip unreadable skill dir {d}: {exc}")
         return out, bundles
 
     dirs, bundles = collect(SKILLS_USER)
