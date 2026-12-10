@@ -81,3 +81,7 @@ warning: in the working copy of '_全库索引.md', LF will be replaced by CRLF 
 warning: in the working copy of '_图谱.md', LF will be replaced by CRLF the next time Git touches it
 warning: in the working copy of 'tools/logs/refresh-20261211-023731.log', LF will be replaced by CRLF the next time Git touches it
 warning: in the working copy of '03-插件生态/插件安全审查清单.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tools/logs/refresh-20261211-025150.log', LF will be replaced by CRLF the next time Git touches it
+git: committed fa79c42
+git: pushed to git@github.com:369Zhi/dsh-vault.git
+== vault refresh done: 2026-12-11 02:51:58 ==
