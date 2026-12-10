@@ -182,7 +182,8 @@ def build():
     """生成整个知识库。可重复执行：先清空 .md，再重建（幂等）。"""
     # 手写笔记不进清理名单（生成器每次重建前会删光 md）
     KEEP = {"08-学习与预算/技能目录成本.md", "99-存档/本次施工记录.md",
-            "03-插件生态/生态补录（非GitHub源）.md", "03-插件生态/GitHub 生态地图.md"}
+            "03-插件生态/生态补录（非GitHub源）.md", "03-插件生态/GitHub 生态地图.md",
+            "03-插件生态/插件安全审查清单.md"}
     for p in VAULT.rglob("*.md"):
         if ".obsidian" in str(p):
             continue
@@ -225,7 +226,7 @@ links: ["00-总览/阅读指引", "00-总览/可视化地图", "01-工作区/工
 
 ## 缺口（诚实标注）
 
-见 [[00-总览/数据缺口]]：GitHub 一级源本次受阻、插件注册表少 6 条、音频链路缺 ffmpeg。
+见 [[00-总览/数据缺口]]：GitHub 一级源已恢复（S302 加速器）、插件注册表已全量 306 条、音频链路缺 ffmpeg（语音已停用）。
 """)
 
     w("00-总览/阅读指引.md", """---
@@ -334,8 +335,8 @@ links: ["00-总览/DSH 第二大脑", "03-插件生态/插件总览"]
 
 | 项 | 状态 | 影响 | 补法 |
 | --- | --- | --- | --- |
-| GitHub 一级源 | ❌ 不通：`gh` token 失效（keyring invalid）+ `127.0.0.1:443` 拒绝（Watt 未开） | 同类构建态只拿到 GitLab（★0–2）与 PyPI/npm 元数据 | `gh auth refresh -h github.com`，或先开 Watt 加速器 |
-| 核心插件注册表 | ⚠️ 306 条中少 6 条（300–306 未取） | 分组表按功能归纳，个别条目可能漏列 | 重新分页 `plugin_manager list_plugins offset=300` |
+| GitHub 一级源 | ✅ 已恢复（S302 加速器；`github.com` 200/1.2s、`api.github.com` 200/0.26s、`gh` 登录 369Zhi） | 生态地图已补 GitHub 条目；GitHub 侧限流/断线时回落本库快照 | `bash tools/refresh_vault.sh` 每 3 天自动重取 |
+| 核心插件注册表 | ✅ 306 条全量（offset=300 已补齐 6 条：optional-session-query-sqlite / optional-tool-session-query / optional-ralph-workflow / tool-ralph / dsh-host-directory-picker-browse / dsh-client-ui-directory-picker-browse） | 分组表为功能归纳，个别条目可能同组 | 无需补；后续刷新重取即可 |
 | 音频链路 | ⚠️ `ffmpeg NOT FOUND`、`assets/voice` 空 | 语音播报已按用户决定停用，不影响本库 | 需用户提供音源或授权装 ffmpeg |
 | 子代理提示词原文 | ⚠️ `app.asar` 内 minified，无常量串 | 继承边界只能给「打包边界」级证据 | 需 DSH 官方文档或非压缩构建 |
 | web_search | ⚠️ 60s 超时（调度器期限） | 未参与本轮取证 | 换 modsearch/read_page 通道 |
