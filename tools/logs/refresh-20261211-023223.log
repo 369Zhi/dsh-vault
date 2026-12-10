@@ -1,9 +1,0 @@
-== vault refresh start: 2026-12-11 02:32:23 ==
-✅ 已生成 78 篇笔记 → D:\warehouse\Zhi369--warehouse
-笔记数: 79
-坏双链: 0
-缺 frontmatter 字段: 2
-   03-插件生态/GitHub 生态地图.md 缺 id:
-   03-插件生态/GitHub 生态地图.md 缺 type:
-围栏不成对: 0 []
-FATAL: check_vault.py failed — 本次不提交
