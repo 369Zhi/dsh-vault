@@ -186,12 +186,15 @@
   },
   "active": "be5237010a680628",
   "lastOpenFiles": [
-    "tools/refresh_vault.py",
+    "tools/refresh_vault.cmd",
+    "03-插件生态/生态补录（非GitHub源）.md",
+    "tools/logs/refresh-20261210-234042.log",
     "_全库索引.md",
+    "_图谱.md",
+    "tools/refresh_vault.py",
     "tools/logs/refresh-20261210-233732.log",
     "tools/logs",
     "tools/refresh_vault.sh",
-    "03-插件生态/生态补录（非GitHub源）.md",
     "99-存档/本次施工记录.md",
     "08-学习与预算/技能目录成本.md",
     "02-技能/self-improving-agent.md",
@@ -201,7 +204,6 @@
     "02-技能/@clawhub_paudyyin·summarize.md",
     "02-技能/@clawhub_ivangdavila·self-improving.md",
     "02-技能/@clawhub_halthelobster·proactive-agent.md",
-    "_图谱.md",
     "99-存档/知识浓缩规则.md",
     "05-插件架构/数据链链路.md",
     "tools/check_vault.py",
@@ -219,8 +221,6 @@
     "05-插件架构/架构总览.md",
     "05-插件架构/数据面与账本.md",
     "05-插件架构/分层拓扑.md",
-    "05-插件架构",
-    "04-Agent树/A-子代理.md",
-    "04-Agent树"
+    "04-Agent树/A-子代理.md"
   ]
 }
