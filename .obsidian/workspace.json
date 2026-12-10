@@ -186,6 +186,7 @@
   },
   "active": "be5237010a680628",
   "lastOpenFiles": [
+    "tools/logs/refresh-20261210-235340.log",
     "_全库索引.md",
     "_图谱.md",
     "03-插件生态/插件总览.md",
@@ -211,7 +212,6 @@
     "02-技能/bailian-knowledge.md",
     "02-技能/bailian-gen.md",
     "02-技能/bailian-finetune.md",
-    "02-技能/bailian-docs-llm-wiki.md",
     "tools/logs/refresh-20261210-235319.log",
     "tools/logs/refresh-20261210-234916.log",
     "tools/logs/refresh-20261210-234609.log",

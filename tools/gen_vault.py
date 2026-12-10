@@ -181,7 +181,8 @@ EDGES = []  # 由 build() 填充，格式 (noteA, noteB, 关系)
 def build():
     """生成整个知识库。可重复执行：先清空 .md，再重建（幂等）。"""
     # 手写笔记不进清理名单（生成器每次重建前会删光 md）
-    KEEP = {"08-学习与预算/技能目录成本.md", "99-存档/本次施工记录.md", "03-插件生态/生态补录（非GitHub源）.md"}
+    KEEP = {"08-学习与预算/技能目录成本.md", "99-存档/本次施工记录.md",
+            "03-插件生态/生态补录（非GitHub源）.md", "03-插件生态/GitHub 生态地图.md"}
     for p in VAULT.rglob("*.md"):
         if ".obsidian" in str(p):
             continue
