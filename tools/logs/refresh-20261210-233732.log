@@ -84,3 +84,8 @@ warning: in the working copy of '99-存档/原有笔记索引.md', LF will be re
 warning: in the working copy of '99-存档/知识浓缩规则.md', LF will be replaced by CRLF the next time Git touches it
 warning: in the working copy of '_全库索引.md', LF will be replaced by CRLF the next time Git touches it
 warning: in the working copy of '_图谱.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tools/logs/refresh-20261210-233732.log', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tools/refresh_vault.sh', LF will be replaced by CRLF the next time Git touches it
+git: committed 2ddcb2c
+git: no remote configured — 仅本地提交（设置 remote 后自动升级为上传）
+== vault refresh done: 2026-12-10 23:37:34 ==
