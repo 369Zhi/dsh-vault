@@ -1,0 +1,226 @@
+{
+  "main": {
+    "id": "038bef4a4436cd43",
+    "type": "split",
+    "children": [
+      {
+        "id": "4e8784f1796dbeea",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f2b0efe97ed82a1d",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d69ad96bbe54256f",
+    "type": "split",
+    "children": [
+      {
+        "id": "86af79f675fe5b1d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "be5237010a680628",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "8fbab46809328a64",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "690d7e37599e9d92",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "0a687999fb9d1c26",
+    "type": "split",
+    "children": [
+      {
+        "id": "3334864a58807d34",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fa39ab3b96684221",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "deepseek_markdown_20261123_8071e6.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "73cf816020fde123",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "deepseek_markdown_20261123_8071e6.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "b9cefb078d17db05",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "c44fbad7edc5f545",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "91215d66da0a001a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "deepseek_markdown_20261123_8071e6.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "be5237010a680628",
+  "lastOpenFiles": [
+    "tools/logs/refresh-20261210-233732.log",
+    "tools/logs",
+    "tools/refresh_vault.sh",
+    "03-插件生态/生态补录（非GitHub源）.md",
+    "99-存档/本次施工记录.md",
+    "08-学习与预算/技能目录成本.md",
+    "_全库索引.md",
+    "02-技能/self-improving-agent.md",
+    "02-技能/@indiv-guipi·find-skills.md",
+    "02-技能/@clawhub_spclaudehome·skill-vetter.md",
+    "02-技能/@clawhub_pskoett·self-improving-agent.md",
+    "02-技能/@clawhub_paudyyin·summarize.md",
+    "02-技能/@clawhub_ivangdavila·self-improving.md",
+    "02-技能/@clawhub_halthelobster·proactive-agent.md",
+    "_图谱.md",
+    "99-存档/知识浓缩规则.md",
+    "05-插件架构/数据链链路.md",
+    "tools/check_vault.py",
+    "99-存档/原有笔记索引.md",
+    "99-存档",
+    "08-学习与预算/学习轮次索引.md",
+    "08-学习与预算",
+    "07-模型与路由/模型路由实测.md",
+    "07-模型与路由",
+    "06-任务递送/递送模式总览.md",
+    "06-任务递送/递送-点对点.md",
+    "06-任务递送/递送-多点对多点.md",
+    "06-任务递送/递送-单点对多点.md",
+    "06-任务递送",
+    "05-插件架构/架构总览.md",
+    "05-插件架构/数据面与账本.md",
+    "05-插件架构/分层拓扑.md",
+    "05-插件架构",
+    "04-Agent树/A-子代理.md",
+    "04-Agent树",
+    "03-插件生态"
+  ]
+}

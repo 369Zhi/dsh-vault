@@ -1,0 +1,86 @@
+== vault refresh start: 2026-12-10 23:37:32 ==
+✅ 已生成 76 篇笔记 → D:\warehouse\Zhi369--warehouse
+笔记数: 77
+坏双链: 0
+缺 frontmatter 字段: 0
+围栏不成对: 0 []
+git: initialized
+warning: in the working copy of '.obsidian/appearance.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.obsidian/core-plugins.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.obsidian/graph.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.obsidian/workspace.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '00-总览/DSH 第二大脑.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '00-总览/可视化地图.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '00-总览/数据缺口.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '00-总览/阅读指引.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '01-工作区/WS-AI资料库.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '01-工作区/WS-DSH家目录.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '01-工作区/WS-主工作区.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '01-工作区/WS-用户技能库.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '01-工作区/WS-知识库.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '01-工作区/工作区总览.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/@clawhub_halthelobster·proactive-agent.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/@clawhub_ivangdavila·self-improving.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/@clawhub_paudyyin·summarize.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/@clawhub_pskoett·self-improving-agent.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/@clawhub_spclaudehome·skill-vetter.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/@indiv-guipi·find-skills.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/academic-paper.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/agent-loadout.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/agent-reporting.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/alibabacloud-workbench-cli.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/bailian-cli.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/bailian-docs-llm-wiki.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/bailian-finetune.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/bailian-gen.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/bailian-knowledge.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/bailian-managed-agent.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/bailian-memory.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/bailian-model-recommend.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/bailian-protocol.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/bailian-sandbox.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/bailian-train-deploy.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/bailian-web-search.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/batch-pipeline.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/cad-drawing.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/cad-modeling.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/find-skills.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/hindsight-coding-agent.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/humanizer-zh-academic.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/literature-review.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/proactive-agent.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/retrieval-drill.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/self-drive.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/self-improving-agent.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/self-improving.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/skill-vetter.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/skillhub-preference.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/summarize.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/team-scaling.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/thinking-protocol.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/tri-source-research.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '02-技能/技能总览.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '03-插件生态/插件总览.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '03-插件生态/本地插件.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '03-插件生态/核心插件分组.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '03-插件生态/第三方插件.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '04-Agent树/A-Agent树总览.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '04-Agent树/A-Lead-7.82hz.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '04-Agent树/A-Ralph.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '04-Agent树/A-Workflow.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '04-Agent树/A-化工CAD制图团队.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '04-Agent树/A-子代理.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '05-插件架构/分层拓扑.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '05-插件架构/数据链链路.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '05-插件架构/数据面与账本.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '05-插件架构/架构总览.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '06-任务递送/递送-单点对多点.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '06-任务递送/递送-多点对多点.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '06-任务递送/递送-点对点.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '06-任务递送/递送模式总览.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '07-模型与路由/模型路由实测.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '08-学习与预算/学习轮次索引.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '99-存档/原有笔记索引.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '99-存档/知识浓缩规则.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '_全库索引.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '_图谱.md', LF will be replaced by CRLF the next time Git touches it
