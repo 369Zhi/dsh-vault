@@ -12,7 +12,7 @@ links: ["10-行为框架/00-入口", "01-工作区/WS-DSH家目录"]
 | 路径 | `D:\dpsk--DSH` |
 | 角色 | DSH 家目录：配置、账本、插件、会话数据、集成。 |
 | 对象 | `profiles/desktop`（package.json、cordis.patch.yml）、`agent-presets/`、`task-board/`、`bot/workspace/`、`integrations/`、`plugins/` |
-| 开工先读 | 入口 → 宪章 → 本文件 |
+| 开工先读 | 边界速览已随工作区根 `AGENTS.md` 注入，直接开工；本文件按需查 |
 
 ## 边界
 
@@ -28,7 +28,7 @@ links: ["10-行为框架/00-入口", "01-工作区/WS-DSH家目录"]
 
 ## 写回规则
 
-- 子 agent：`10-行为框架/子目录/WS-DSH家目录/写回/<编号>-<角色>.md`。
+- 子 agent：会话区本地 `D:\dpsk--DSH\im\reports\子任务写回\<编号>-<角色>.md`，任务完结默认即清。
 - 主 agent：插件与架构类结论写 `主目录/`。其余留本文件。
 
 ## 已知事实
