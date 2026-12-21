@@ -35,3 +35,4 @@ links: ["10-行为框架/00-入口", "01-工作区/WS-DSH家目录"]
 
 - 微信通道靠 `@xmanrui/dsh-im`（botId `wx_a6318a235f80249b47148ce6`）。投递口与 GUI 同端口，随宿主重启漂移。
 - 官方条目 `include:agent-instructions` 显示停用，但会话仍收到 `~/.agents/AGENTS.md`。实际注入者未定位（疑为预设层加载行，或 `@linxin666/dsh-web-all` 内含的 liangshen）。改指令加载相关插件前先核实。
+- 2026-12-21 实测：在运行中的宿主内做任何触发 `pnpm` 的插件操作（`remove_bundle`、`install_bundle`），会因重导入 `@napi-rs/keyring` 原生模块而 EPERM，并留下半成品。插件装卸只在 DSH 关闭后于外部终端执行；运行中只允许不触发 pnpm 的 `set_plugin`、`set_bundle`。一次只动一个。
