@@ -1,0 +1,37 @@
+---
+id: ws-home-lead
+type: charter
+tags: [行为框架, 工作区, WS-DSH家目录]
+links: ["10-行为框架/00-入口", "01-工作区/WS-DSH家目录"]
+---
+
+# WS-DSH家目录 · 主 agent
+
+| 项 | 内容 |
+| --- | --- |
+| 路径 | `D:\dpsk--DSH` |
+| 角色 | DSH 家目录：配置、账本、插件、会话数据、集成。 |
+| 对象 | `profiles/desktop`（package.json、cordis.patch.yml）、`agent-presets/`、`task-board/`、`bot/workspace/`、`integrations/`、`plugins/` |
+| 开工先读 | 入口 → 宪章 → 本文件 |
+
+## 边界
+
+- 默认只读。
+- 这是**正在运行的宿主自身的组合**。禁止原地改组合、调 bundle 顺序、装卸或升级插件、重装依赖、重启 dsh。
+- zhi369 明确授权后也只能：先只读分析 → 给 apply 与 rollback 脚本（可重复执行、带快照）→ 由 zhi369 在外部终端执行并回贴输出。
+
+## 对子硬约束（派进本工作区的子 agent 必须遵守）
+
+1. 任何写入前先确认路径不在 `profiles/`、`agent-presets/` 下。在，就停。
+2. 读 `app.asar` 内的文件用 read 工具，或 `ELECTRON_RUN_AS_NODE=1 "DSH NEXT.exe" -e`。不对 273MB 的包做全量 grep。
+3. 插件结论必须带版本号与复核日期。仓库无法核实的插件不装。
+
+## 写回规则
+
+- 子 agent：`10-行为框架/子目录/WS-DSH家目录/写回/<编号>-<角色>.md`。
+- 主 agent：插件与架构类结论写 `主目录/`。其余留本文件。
+
+## 已知事实
+
+- 微信通道靠 `@xmanrui/dsh-im`（botId `wx_a6318a235f80249b47148ce6`）。投递口与 GUI 同端口，随宿主重启漂移。
+- 官方条目 `include:agent-instructions` 显示停用，但会话仍收到 `~/.agents/AGENTS.md`。实际注入者未定位（疑为预设层加载行，或 `@linxin666/dsh-web-all` 内含的 liangshen）。改指令加载相关插件前先核实。

@@ -187,7 +187,10 @@ def build():
     for p in VAULT.rglob("*.md"):
         if ".obsidian" in str(p):
             continue
-        if p.relative_to(VAULT).as_posix() in KEEP:
+        rel = p.relative_to(VAULT).as_posix()
+        # 整目录豁免（2026-12-21）：行为框架是 Zhi369 手写规则库，全部不参与清理
+        KEEP_DIRS = ("10-行为框架",)
+        if rel in KEEP or rel.split("/", 1)[0] in KEEP_DIRS:
             continue
         p.unlink()
 

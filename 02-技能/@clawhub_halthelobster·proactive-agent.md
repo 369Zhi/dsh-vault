@@ -7,7 +7,7 @@ links: ["02-技能/技能总览"]
 
 # proactive-agent
 
-- 描述：（SKILL.md 未写 description，正文首行已提取）
+- 描述：Transform AI agents from task-followers into proactive partners that anticipate needs and continuously improve. Now with WAL Protocol, Worki
 - 路径：`~/.agents/skills/@clawhub_halthelobster/proactive-agent`
 - 归属包：clawhub 安装包 `@clawhub_halthelobster`，技能在子目录
 - 是否有 SKILL.md：是
