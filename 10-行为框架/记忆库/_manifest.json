@@ -1,0 +1,592 @@
+{
+  "exportedAt": "2026-12-23T14:55:27.312Z",
+  "globalCount": 65,
+  "workspaceCount": 0,
+  "entries": [
+    {
+      "scope": "global",
+      "id": "mem-6c6b7e190165",
+      "category": "entities",
+      "path": "全局/entities/人物/马永龙.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\entities\\人物\\马永龙.md",
+      "sha256": "e68291dd81545eb773db12cd8319caa690281721456743344550cc9e7231af75",
+      "bytes": 781
+    },
+    {
+      "scope": "global",
+      "id": "mem-bd2697075c70",
+      "category": "entities",
+      "path": "全局/entities/技术方案/autocad_chinese_garbled_text.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\entities\\技术方案\\autocad_chinese_garbled_text.md",
+      "sha256": "153783745193d641b3c2fed6878cf86b84c89ca5239b4c1ca8123007172858d8",
+      "bytes": 789
+    },
+    {
+      "scope": "global",
+      "id": "mem-a59a08337841",
+      "category": "entities",
+      "path": "全局/entities/技术方案/autocad_pfd.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\entities\\技术方案\\autocad_pfd.md",
+      "sha256": "3fbbf305d70b414cfdb689ada61479a49c6938d2e262c7322401febd8517212f",
+      "bytes": 926
+    },
+    {
+      "scope": "global",
+      "id": "mem-fcb9fcfc3083",
+      "category": "entities",
+      "path": "全局/entities/技术方案/dsh-vault与市场索引证书配置.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\entities\\技术方案\\dsh-vault与市场索引证书配置.md",
+      "sha256": "24db625074ff092fd8c7d5e5c720fe253c190af1cd8711605e1cd79287498213",
+      "bytes": 834
+    },
+    {
+      "scope": "global",
+      "id": "mem-9d09b78d909f",
+      "category": "entities",
+      "path": "全局/entities/技术方案/dsh-voice-mode_插件.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\entities\\技术方案\\dsh-voice-mode_插件.md",
+      "sha256": "a51656c6d10b5c14089354bc1f3bc8d809e1f48ccbb89701e249730cbee10352",
+      "bytes": 1399
+    },
+    {
+      "scope": "global",
+      "id": "mem-09d2b23ffdab",
+      "category": "entities",
+      "path": "全局/entities/技术方案/dsh_provider_config.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\entities\\技术方案\\dsh_provider_config.md",
+      "sha256": "483e607248ec288a778d0468e69f1d51cdb01c9abe7fec814de081a667fabc69",
+      "bytes": 933
+    },
+    {
+      "scope": "global",
+      "id": "mem-4edcbb115b47",
+      "category": "entities",
+      "path": "全局/entities/技术方案/dsh子代理白名单机制.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\entities\\技术方案\\dsh子代理白名单机制.md",
+      "sha256": "a12e8604695c99e1570fc4fe2708c6b7f187a21ffa77361d04f6ad709edd9121",
+      "bytes": 1402
+    },
+    {
+      "scope": "global",
+      "id": "mem-3d191d912063",
+      "category": "entities",
+      "path": "全局/entities/技术方案/dsh模型选择器数据链路.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\entities\\技术方案\\dsh模型选择器数据链路.md",
+      "sha256": "c4c4f5989efccf34b2be6805a7a7878adac3772f40a69abdc0f5355dcc6da12b",
+      "bytes": 1289
+    },
+    {
+      "scope": "global",
+      "id": "mem-176b442f2b10",
+      "category": "entities",
+      "path": "全局/entities/技术方案/local-memory-hub_本地记忆插件方案.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\entities\\技术方案\\local-memory-hub_本地记忆插件方案.md",
+      "sha256": "10123f3e2eda424abd717689632b9d0f7430a2f8a7f752760b858b7eca863cb1",
+      "bytes": 1921
+    },
+    {
+      "scope": "global",
+      "id": "mem-8a385995c3f2",
+      "category": "entities",
+      "path": "全局/entities/技术方案/mouse_drv.ps1.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\entities\\技术方案\\mouse_drv.ps1.md",
+      "sha256": "c0328d500cb722d07c8e592d044055bf4b96630fbbdea49c0980359660716ab6",
+      "bytes": 1390
+    },
+    {
+      "scope": "global",
+      "id": "mem-1cbfad7cbf33",
+      "category": "entities",
+      "path": "全局/entities/技术方案/noakadexpi.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\entities\\技术方案\\noakadexpi.md",
+      "sha256": "ff22389259ca40b8e15d092bcd9bcb3584f3e59ed9a3e32db596708aa3d622ae",
+      "bytes": 633
+    },
+    {
+      "scope": "global",
+      "id": "mem-bf7a3087171f",
+      "category": "entities",
+      "path": "全局/entities/技术方案/openviking_部署方案.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\entities\\技术方案\\openviking_部署方案.md",
+      "sha256": "959348e8ac0dcac4daf4c40b244020848bf9f0c485af3f070608a97ba12b3bea",
+      "bytes": 1653
+    },
+    {
+      "scope": "global",
+      "id": "mem-1b0be340c4b5",
+      "category": "entities",
+      "path": "全局/entities/技术方案/pid_knowledge_graph.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\entities\\技术方案\\pid_knowledge_graph.md",
+      "sha256": "22c68c408169d65a725576f4388fd74633a1560e1ba9cc036da4367b91e6877b",
+      "bytes": 753
+    },
+    {
+      "scope": "global",
+      "id": "mem-a7b0a5979e9a",
+      "category": "entities",
+      "path": "全局/entities/技术方案/pydexpi.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\entities\\技术方案\\pydexpi.md",
+      "sha256": "b113fd8bbb44dd2da99c9a2f18d5191587bf539c4ea9c0b2e24cfe5ccff8955e",
+      "bytes": 748
+    },
+    {
+      "scope": "global",
+      "id": "mem-1860c814deec",
+      "category": "entities",
+      "path": "全局/entities/技术方案/vdi_digital_engineer.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\entities\\技术方案\\vdi_digital_engineer.md",
+      "sha256": "a895e2beaaa78f667aa2e991742bf19a0b779c8e817da0bc403c7181ebdd65cb",
+      "bytes": 727
+    },
+    {
+      "scope": "global",
+      "id": "mem-d39eef93be9c",
+      "category": "entities",
+      "path": "全局/entities/技术方案/voice.ps1.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\entities\\技术方案\\voice.ps1.md",
+      "sha256": "2bb6c75c1a3aa33c55099c2c4fa1c2728e309c3915ec838b8bb092a0654d9c6d",
+      "bytes": 649
+    },
+    {
+      "scope": "global",
+      "id": "mem-17f14e541ef2",
+      "category": "entities",
+      "path": "全局/entities/技术方案/本机cad环境.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\entities\\技术方案\\本机cad环境.md",
+      "sha256": "7446ad58316bc0c813b5db919524251f3f70d6d6cb37622715f73de01ce1ecc4",
+      "bytes": 1728
+    },
+    {
+      "scope": "global",
+      "id": "mem-8754a94202e9",
+      "category": "events",
+      "path": "全局/events/2026/12/22/GitHub化工P&ID参考仓库调研.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\events\\2026\\12\\22\\GitHub化工P&ID参考仓库调研.md",
+      "sha256": "021b1616857456e0d5ae2758ca00b8163a8c3b9fb53d9e2c0f6a65e8249b2f14",
+      "bytes": 1981
+    },
+    {
+      "scope": "global",
+      "id": "mem-b6382c785cdd",
+      "category": "events",
+      "path": "全局/events/2026/12/22/化工CAD插件去重执行.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\events\\2026\\12\\22\\化工CAD插件去重执行.md",
+      "sha256": "ecf2a6ff5120f406f158e3ac67d384cd3a93b6524e6e4c0c0544e47f1f4700e9",
+      "bytes": 1031
+    },
+    {
+      "scope": "global",
+      "id": "mem-938b429d23a7",
+      "category": "events",
+      "path": "全局/events/2026/12/22/学习架构构造额外预算批准.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\events\\2026\\12\\22\\学习架构构造额外预算批准.md",
+      "sha256": "8a97c61c98b7c3ecdfb6451e8a8d2c5f73128854fc900fd3d24195df136e92aa",
+      "bytes": 927
+    },
+    {
+      "scope": "global",
+      "id": "mem-e5bed9c6d694",
+      "category": "events",
+      "path": "全局/events/2026/12/22/学习汇报安排.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\events\\2026\\12\\22\\学习汇报安排.md",
+      "sha256": "a77bd919cb86c234049724342e00a562242b4f71e3ce3174d5c05b891e18230e",
+      "bytes": 899
+    },
+    {
+      "scope": "global",
+      "id": "mem-bd26d23345fd",
+      "category": "events",
+      "path": "全局/events/2026/12/23/dsh-voice-mode_安装完成.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\events\\2026\\12\\23\\dsh-voice-mode_安装完成.md",
+      "sha256": "b91eca3fb9436cd2f068bbf4c77b4ba295145966e73c4affb5b23b5b86603294",
+      "bytes": 2448
+    },
+    {
+      "scope": "global",
+      "id": "mem-4443ed57d257",
+      "category": "events",
+      "path": "全局/events/2026/12/23/本地记忆插件方案确定.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\events\\2026\\12\\23\\本地记忆插件方案确定.md",
+      "sha256": "4130f6beaeb4001002459194c41457e00a5fc79bcb9031d5b7fe8846551aa1ba",
+      "bytes": 11918
+    },
+    {
+      "scope": "global",
+      "id": "mem-0c1181db5974",
+      "category": "preferences",
+      "path": "全局/preferences/default/生视频默认策略.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\default\\生视频默认策略.md",
+      "sha256": "6e4945cdbe20c13c01a4d0057da42a143a42a0e5ea836080274b9edb66c50e1e",
+      "bytes": 886
+    },
+    {
+      "scope": "global",
+      "id": "mem-72d6f4564eb7",
+      "category": "preferences",
+      "path": "全局/preferences/lead/生图默认策略.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\lead\\生图默认策略.md",
+      "sha256": "5aa47e545607e380e27cc37e5fb0ab82a075afc01dc8e8e447e625db77b7133a",
+      "bytes": 697
+    },
+    {
+      "scope": "global",
+      "id": "mem-a2bb73c114eb",
+      "category": "preferences",
+      "path": "全局/preferences/user/api密钥安全红线.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\api密钥安全红线.md",
+      "sha256": "006de19bee7048389160da6586acb97e6222eb0a8009f07ae7d5e17a2ba1650d",
+      "bytes": 635
+    },
+    {
+      "scope": "global",
+      "id": "mem-3ea776bc91aa",
+      "category": "preferences",
+      "path": "全局/preferences/user/cad文件命名规则.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\cad文件命名规则.md",
+      "sha256": "a7c92f1a1218fa2500cffcacd392c61e7ff7b126dd5c21f051e681f5ead7a563",
+      "bytes": 888
+    },
+    {
+      "scope": "global",
+      "id": "mem-04f206e7125b",
+      "category": "preferences",
+      "path": "全局/preferences/user/cad绘图临时文件清理规则.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\cad绘图临时文件清理规则.md",
+      "sha256": "704cc474ca6d3f6adcacf7ce6603d041327d68300e89ec0157a83f5be10574dc",
+      "bytes": 628
+    },
+    {
+      "scope": "global",
+      "id": "mem-308db8c5f674",
+      "category": "preferences",
+      "path": "全局/preferences/user/主agent团队定位与分工.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\主agent团队定位与分工.md",
+      "sha256": "519502a64f09c35bb0635e8fd2ba39848e4412d4a4b62463b9f20817792c041f",
+      "bytes": 795
+    },
+    {
+      "scope": "global",
+      "id": "mem-a2a55c38de3c",
+      "category": "preferences",
+      "path": "全局/preferences/user/交付反馈记录口径.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\交付反馈记录口径.md",
+      "sha256": "12435d5342a0b7ebd204777d8e0e61f7ff57a486c3998c3d0a47fe49d178e2d6",
+      "bytes": 620
+    },
+    {
+      "scope": "global",
+      "id": "mem-3d675f0c9bf7",
+      "category": "preferences",
+      "path": "全局/preferences/user/代码注释风格.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\代码注释风格.md",
+      "sha256": "5364f7f420cd643419af428f0379447e2bedaca53ed5ea990f1244c7cf7de75f",
+      "bytes": 491
+    },
+    {
+      "scope": "global",
+      "id": "mem-1c71c48515e7",
+      "category": "preferences",
+      "path": "全局/preferences/user/任务收尾交付方式.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\任务收尾交付方式.md",
+      "sha256": "58e368ff6e6a4c82d13dab74e695da211335eb771dab6574a70380e011c9b2b9",
+      "bytes": 575
+    },
+    {
+      "scope": "global",
+      "id": "mem-721209264fc2",
+      "category": "preferences",
+      "path": "全局/preferences/user/化工cad制图规范.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\化工cad制图规范.md",
+      "sha256": "64ca2219991ecbdaa7e78c482cc443e0d605574090e866126934b43dd6d2a21a",
+      "bytes": 589
+    },
+    {
+      "scope": "global",
+      "id": "mem-bac5c0ca552b",
+      "category": "preferences",
+      "path": "全局/preferences/user/化工制图默认字体.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\化工制图默认字体.md",
+      "sha256": "16de7893f9edac0adb525c049fadd14bccbcf5ca433489cd0f98f5becef4e034",
+      "bytes": 678
+    },
+    {
+      "scope": "global",
+      "id": "mem-fb86b037db57",
+      "category": "preferences",
+      "path": "全局/preferences/user/化工工艺设计首要依据.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\化工工艺设计首要依据.md",
+      "sha256": "1f215d1d10c7525781c8ad614b36aca284081455335f44a8e6c0257faa18cb5f",
+      "bytes": 747
+    },
+    {
+      "scope": "global",
+      "id": "mem-e77aa146852b",
+      "category": "preferences",
+      "path": "全局/preferences/user/图纸标题栏专业名称规范.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\图纸标题栏专业名称规范.md",
+      "sha256": "22826418174f850fc243d1ea5a4e4510cc91a63c2001e29d35c2f27a762c3e6e",
+      "bytes": 567
+    },
+    {
+      "scope": "global",
+      "id": "mem-785b5ae9e70f",
+      "category": "preferences",
+      "path": "全局/preferences/user/处理问题流程.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\处理问题流程.md",
+      "sha256": "ceef243450da69bee164266dc4b996894c9e0fc44e17175e71cd105e2f29c231",
+      "bytes": 620
+    },
+    {
+      "scope": "global",
+      "id": "mem-37a8aabb6bb5",
+      "category": "preferences",
+      "path": "全局/preferences/user/学习主题池与边界.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\学习主题池与边界.md",
+      "sha256": "af2940f3d07ced2bdd47cf404d7000cf99f6f71be252afdba5cb1842384743ee",
+      "bytes": 498
+    },
+    {
+      "scope": "global",
+      "id": "mem-068bc3ae2b15",
+      "category": "preferences",
+      "path": "全局/preferences/user/学习投入优先级.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\学习投入优先级.md",
+      "sha256": "d7c71ab31020440f531c1b70daef773eb5ea280e8bb389cf362289c619f8a603",
+      "bytes": 536
+    },
+    {
+      "scope": "global",
+      "id": "mem-058c10eee3a6",
+      "category": "preferences",
+      "path": "全局/preferences/user/学习搜集工具选择.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\学习搜集工具选择.md",
+      "sha256": "f13022c2271b32c386bba6c384f633830a7fd072e9095ae59bca6e781e605b91",
+      "bytes": 521
+    },
+    {
+      "scope": "global",
+      "id": "mem-64a2feecf3ec",
+      "category": "preferences",
+      "path": "全局/preferences/user/学习模型路由.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\学习模型路由.md",
+      "sha256": "beaf23ac507a831a1dfb0e300de118c082e17599e5adf3917eb861afe4e40916",
+      "bytes": 979
+    },
+    {
+      "scope": "global",
+      "id": "mem-fe443bba1e09",
+      "category": "preferences",
+      "path": "全局/preferences/user/工作收尾清理规则.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\工作收尾清理规则.md",
+      "sha256": "0a6b12ca117970c7d2b2f46a5337902b258e73215c4fd2128375c16697f67f8a",
+      "bytes": 919
+    },
+    {
+      "scope": "global",
+      "id": "mem-7f09dcafa5ef",
+      "category": "preferences",
+      "path": "全局/preferences/user/开发规则.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\开发规则.md",
+      "sha256": "5044179f4b60c0734522ec5fda0b37df532010b7639910821f3d0628f632b6e9",
+      "bytes": 1165
+    },
+    {
+      "scope": "global",
+      "id": "mem-62ff78a93bec",
+      "category": "preferences",
+      "path": "全局/preferences/user/技能安装来源偏好.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\技能安装来源偏好.md",
+      "sha256": "d5c773eaf5073a58aa7fb6e2a70594213093c5e19bf80e0a7776e60490c381be",
+      "bytes": 885
+    },
+    {
+      "scope": "global",
+      "id": "mem-d964ac754e4d",
+      "category": "preferences",
+      "path": "全局/preferences/user/招聘检索偏好.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\招聘检索偏好.md",
+      "sha256": "a6c2535b130281eb5e3abf5ea8b62936d9023886d0bd4f0d8a6bc0a9fc41d2d4",
+      "bytes": 1277
+    },
+    {
+      "scope": "global",
+      "id": "mem-65e130e0abb8",
+      "category": "preferences",
+      "path": "全局/preferences/user/插件供应链安全审查.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\插件供应链安全审查.md",
+      "sha256": "a3a0d95025b31dcfe0c3b43236f565d3f291bd5b97ccf659273069c625d13c5a",
+      "bytes": 810
+    },
+    {
+      "scope": "global",
+      "id": "mem-9ec069b20193",
+      "category": "preferences",
+      "path": "全局/preferences/user/插件操作确认流程.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\插件操作确认流程.md",
+      "sha256": "b8099e0edc455fb7cb8530018031d827370279c7913b5883e3a100e31cd80824",
+      "bytes": 1553
+    },
+    {
+      "scope": "global",
+      "id": "mem-7a2819924987",
+      "category": "preferences",
+      "path": "全局/preferences/user/文献检索偏好.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\文献检索偏好.md",
+      "sha256": "89148d19f752b660c931744b8878b85d1611c7c4f74f49400729f7cb4cb853db",
+      "bytes": 571
+    },
+    {
+      "scope": "global",
+      "id": "mem-2434e8bb2933",
+      "category": "preferences",
+      "path": "全局/preferences/user/文献检索导入zotero.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\文献检索导入zotero.md",
+      "sha256": "ba5b8c9e5270d42322cf2459523dbaab71edbffaf81cf352b552ed21fe51f204",
+      "bytes": 596
+    },
+    {
+      "scope": "global",
+      "id": "mem-02f3eb2c9fe2",
+      "category": "preferences",
+      "path": "全局/preferences/user/本机代理_加速器双工具.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\本机代理_加速器双工具.md",
+      "sha256": "52dcc8b3ec1d7889a4181456a665d41dc97fc81502695f98b4a22809e2159a21",
+      "bytes": 938
+    },
+    {
+      "scope": "global",
+      "id": "mem-59c8f4c08af4",
+      "category": "preferences",
+      "path": "全局/preferences/user/每日学习汇报.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\每日学习汇报.md",
+      "sha256": "2073f0df40507509e9f5242dbd38c30011ca7c8b921416908278f07dc6db1692",
+      "bytes": 638
+    },
+    {
+      "scope": "global",
+      "id": "mem-7049501c44b8",
+      "category": "preferences",
+      "path": "全局/preferences/user/毕业论文格式权威来源.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\毕业论文格式权威来源.md",
+      "sha256": "5815ec6dc22d76568fc38a8809d6cb4b311cfafe594b17089d401d1881d344b5",
+      "bytes": 702
+    },
+    {
+      "scope": "global",
+      "id": "mem-7a940e09cd83",
+      "category": "preferences",
+      "path": "全局/preferences/user/毕业论文正文格式.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\毕业论文正文格式.md",
+      "sha256": "bfd982aa7476c48f3a7cf80d2c45fc6c2a6616874092a56e77fe38cc69dd3ca8",
+      "bytes": 818
+    },
+    {
+      "scope": "global",
+      "id": "mem-d88ff39eb523",
+      "category": "preferences",
+      "path": "全局/preferences/user/用户消息优先插话处理.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\用户消息优先插话处理.md",
+      "sha256": "d710ffea3a8ea9c80a98a92fc9115a2caf281ecf352d724f07ab7f6a0f60e31c",
+      "bytes": 1386
+    },
+    {
+      "scope": "global",
+      "id": "mem-94360216c01f",
+      "category": "preferences",
+      "path": "全局/preferences/user/系统gui优先原则.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\系统gui优先原则.md",
+      "sha256": "2cfb519b5b5a431b85472c9f817cfb00065e309ef6cdc89b6947316cd3ca47ef",
+      "bytes": 604
+    },
+    {
+      "scope": "global",
+      "id": "mem-860764b8701e",
+      "category": "preferences",
+      "path": "全局/preferences/user/自主学习时间安排.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\自主学习时间安排.md",
+      "sha256": "4aba6cecaaf55e37f14354ae0538c3d39a5833e96790d7dddf8205f037339860",
+      "bytes": 533
+    },
+    {
+      "scope": "global",
+      "id": "mem-6353dcf8fc46",
+      "category": "preferences",
+      "path": "全局/preferences/user/自主学习额度规则.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\自主学习额度规则.md",
+      "sha256": "0ddef8583d6620a5861d4bc79a318a14cf1d09ce2f4a97cc202ccb0ef387392c",
+      "bytes": 513
+    },
+    {
+      "scope": "global",
+      "id": "mem-d23c50af1a02",
+      "category": "preferences",
+      "path": "全局/preferences/user/重复文件去重规则.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\重复文件去重规则.md",
+      "sha256": "f85a162915d308a60be2ba1f2683f2f25c05a339b5193ed89fd0c825953668e9",
+      "bytes": 567
+    },
+    {
+      "scope": "global",
+      "id": "mem-e8b9f086fb38",
+      "category": "preferences",
+      "path": "全局/preferences/user/长期记忆写入确认流程.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\user\\长期记忆写入确认流程.md",
+      "sha256": "3da06eb18a336f847a1d600544f52ff1ae80dd0abe6439fa07aa4dad5313bf19",
+      "bytes": 655
+    },
+    {
+      "scope": "global",
+      "id": "mem-46331cd35458",
+      "category": "preferences",
+      "path": "全局/preferences/zhi369/实时语音交互偏好.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\zhi369\\实时语音交互偏好.md",
+      "sha256": "e97fd7744e4151286f03128e106dff7f8c70400380125d4b73d27e700c84cdb7",
+      "bytes": 845
+    },
+    {
+      "scope": "global",
+      "id": "mem-e9a008450f4f",
+      "category": "preferences",
+      "path": "全局/preferences/zhi369/权限层级与操作审批.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\zhi369\\权限层级与操作审批.md",
+      "sha256": "bfa8394575172a43f7375c6cbb87c04985eceae0cc5693310be007df24b7700d",
+      "bytes": 908
+    },
+    {
+      "scope": "global",
+      "id": "mem-daa367b4775c",
+      "category": "preferences",
+      "path": "全局/preferences/zhi369/模型切换自主决策.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\zhi369\\模型切换自主决策.md",
+      "sha256": "77696abe0f0278f9c0291f530a5eb341b7a37a5dba31a489724f523ba942ab67",
+      "bytes": 537
+    },
+    {
+      "scope": "global",
+      "id": "mem-5ba0917043c1",
+      "category": "preferences",
+      "path": "全局/preferences/zhi369/模型路由协议.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\preferences\\zhi369\\模型路由协议.md",
+      "sha256": "18b5850a0ee39d509676587f80431cb86c491d0b699b54e8cbf37c3e593321bc",
+      "bytes": 706
+    },
+    {
+      "scope": "global",
+      "id": "mem-4454cc764d41",
+      "category": "profile.md",
+      "path": "全局/profile.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\profile.md",
+      "sha256": "c964f225be56203eaa92ee4a54ca4e28d0d55543c9026bd4c773ba7936fb9651",
+      "bytes": 395
+    },
+    {
+      "scope": "global",
+      "id": "mem-69963cb306b6",
+      "category": "soul.md",
+      "path": "全局/soul.md",
+      "source": "D:\\deepseeknext--1-2026-11-240330\\data\\viking\\default\\user\\default\\memories\\soul.md",
+      "sha256": "38d4cfaf234081ea3df3b00af98af74cd16e11882601a2028d9f81bb0cea409d",
+      "bytes": 770
+    }
+  ]
+}
