@@ -5,7 +5,7 @@ tags: ["memory","openviking","entities"]
 source: "openviking"
 workspace: "global"
 source_path: "entities/技术方案/dsh子代理白名单机制.md"
-exported: "2026-12-23T14:55:27.312Z"
+exported: "2026-12-30T19:15:02.975Z"
 ---
 # DSH子代理白名单机制
 DSH 子代理可用 provider 列表在会话创建时冻结，活会话内修改磁盘配置无效。

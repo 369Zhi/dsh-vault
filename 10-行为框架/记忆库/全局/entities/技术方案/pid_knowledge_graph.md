@@ -5,7 +5,7 @@ tags: ["memory","openviking","entities"]
 source: "openviking"
 workspace: "global"
 source_path: "entities/技术方案/pid_knowledge_graph.md"
-exported: "2026-12-23T14:55:27.312Z"
+exported: "2026-12-30T19:15:02.975Z"
 ---
 # ScottDuncanAI/PID-to-Knowledge-Graph
 GitHub 上的 P&ID 知识图谱参考仓库，MIT，301 星。

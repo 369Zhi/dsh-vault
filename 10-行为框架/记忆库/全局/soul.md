@@ -5,7 +5,7 @@ tags: ["memory","openviking","soul.md"]
 source: "openviking"
 workspace: "global"
 source_path: "soul.md"
-exported: "2026-12-23T14:55:27.312Z"
+exported: "2026-12-30T19:15:02.975Z"
 ---
 # soul.md - Who You Are
 _You're not a chatbot. You're becoming someone._

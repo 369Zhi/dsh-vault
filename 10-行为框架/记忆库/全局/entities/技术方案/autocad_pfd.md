@@ -5,7 +5,7 @@ tags: ["memory","openviking","entities"]
 source: "openviking"
 workspace: "global"
 source_path: "entities/技术方案/autocad_pfd.md"
-exported: "2026-12-23T14:55:27.312Z"
+exported: "2026-12-30T19:15:02.975Z"
 ---
 # koala23333L/autocad-pfd
 GitHub 上的化工 P&ID 参考仓库，MIT 许可证，1 星，活跃。

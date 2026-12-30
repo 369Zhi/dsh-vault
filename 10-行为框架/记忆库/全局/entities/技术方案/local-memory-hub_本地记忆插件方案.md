@@ -5,7 +5,7 @@ tags: ["memory","openviking","entities"]
 source: "openviking"
 workspace: "global"
 source_path: "entities/技术方案/local-memory-hub_本地记忆插件方案.md"
-exported: "2026-12-23T14:55:27.312Z"
+exported: "2026-12-30T19:15:02.975Z"
 ---
 # local-memory-hub 本地记忆插件方案
 用户决定建立 local-memory-hub 本地记忆插件，反代聚合现有记忆插件并连接 Obsidian 做备份。
@@ -28,18 +28,27 @@ exported: "2026-12-23T14:55:27.312Z"
 - 导出前过滤 sk-/token/密码等密钥
 
 ## 落地步骤
-- P0：等 pending 清零后跑验收脚本
-- P1：建 tools\memory-hub\ 并注册每 3 天计划任务
+- P0：等 pending 清零后跑验收脚本（进行中，pending 仍有 1131 条，2026-12-23 22:56 实测）
+- P1：✅ 已完成（2026-12-23）——建 tools\memory-hub\ 并注册每 3 天计划任务
 - P2：写 DSH 本地插件 local-memory-hub
 - P3：每个工作区 .memory\workspace\ + 会话后可记忆成分提取
 - P4：全量验收与回滚
+
+## 当前进度（2026-12-23）
+- 导出脚本 tools\memory-hub\export-obsidian.mjs、任务入口 sync-obsidian.bat 已创建
+- 已导出 65 篇全局记忆到 D:\warehouse\Zhi369--warehouse\10-行为框架\记忆库\全局\（OpenViking 原文 + 统一 frontmatter）
+- 生成 _索引.md、_manifest.json（清单 + sha256）
+- check_vault.py 校验通过：166 篇、坏双链 0、缺 frontmatter 0、围栏失衡 0
+- 重复运行导出已验证幂等
+- 计划任务 DSH-Memory-Obsidian-Sync：每 3 天 03:15 运行，首次 2026-12-25 03:15；DSH-Vault-Refresh 在 03:30 做生成校验 + git 提交推送
+- 工作区记忆目录（工作区\<WS名>）目前导出 0 篇，因 .memory\workspace 尚未建立，脚本已支持，P3 建好后会自动纳入
 
 <!-- MEMORY_FIELDS
 {
   "category": "技术方案",
   "name": "local-memory-hub 本地记忆插件方案",
-  "source_extraction_id": "983a58e2f3ad4766977770e8265f9c4b",
-  "version": 1,
+  "source_extraction_id": "e644f40772504d208e05758379cef473",
+  "version": 2,
   "memory_type": "entities"
 }
 -->

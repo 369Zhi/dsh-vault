@@ -5,7 +5,7 @@ tags: ["memory","openviking","entities"]
 source: "openviking"
 workspace: "global"
 source_path: "entities/技术方案/dsh_provider_config.md"
-exported: "2026-12-23T14:55:27.312Z"
+exported: "2026-12-30T19:15:02.975Z"
 ---
 # DSH Provider 配置热刷新
 DSH 新增 provider 不需要重启，llm-pi-ai 的 config.providers 是 z. dict(profile).volatile()。

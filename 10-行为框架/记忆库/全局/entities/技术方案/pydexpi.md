@@ -5,7 +5,7 @@ tags: ["memory","openviking","entities"]
 source: "openviking"
 workspace: "global"
 source_path: "entities/技术方案/pydexpi.md"
-exported: "2026-12-23T14:55:27.312Z"
+exported: "2026-12-30T19:15:02.975Z"
 ---
 # process-intelligence-research/pyDEXPI
 GitHub 上的化工 P&ID 校验规则仓库，AGPL-3.0，271 星，活跃。

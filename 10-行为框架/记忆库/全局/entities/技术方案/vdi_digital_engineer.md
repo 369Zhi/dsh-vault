@@ -5,7 +5,7 @@ tags: ["memory","openviking","entities"]
 source: "openviking"
 workspace: "global"
 source_path: "entities/技术方案/vdi_digital_engineer.md"
-exported: "2026-12-23T14:55:27.312Z"
+exported: "2026-12-30T19:15:02.975Z"
 ---
 # Apoda-sisu/vdi-digital-engineer
 GitHub 上的管道规范数字化工程仓库，Apache-2.0，0 星。

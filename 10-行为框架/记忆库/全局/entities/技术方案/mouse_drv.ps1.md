@@ -5,7 +5,7 @@ tags: ["memory","openviking","entities"]
 source: "openviking"
 workspace: "global"
 source_path: "entities/技术方案/mouse_drv.ps1.md"
-exported: "2026-12-23T14:55:27.312Z"
+exported: "2026-12-30T19:15:02.975Z"
 ---
 # mouse_drv.ps1 提权鼠标驱动
 - 位于 `C:\Users\倪晖\.dsh\bot\workspace\mouse_drv.ps1`，是普通权限进程控制桌面光标的唯一可行方案。

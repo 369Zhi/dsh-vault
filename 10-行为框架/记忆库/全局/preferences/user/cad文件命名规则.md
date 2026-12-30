@@ -5,7 +5,7 @@ tags: ["memory","openviking","preferences"]
 source: "openviking"
 workspace: "global"
 source_path: "preferences/user/cad文件命名规则.md"
-exported: "2026-12-23T14:55:27.312Z"
+exported: "2026-12-30T19:15:02.975Z"
 ---
 - 所有 CAD 交付文件一律按「标题 + 工段」语义命名，例如「年产一万吨肉桂酸-Perkin缩合路线-工艺流程简图.dwg」「年产一万吨肉桂酸-原料精制与配料缩合.dwg」，不再使用 4150-00 这类纯图号命名。
 - 若标题与工段都无法作为命名依托，先向用户要名字，不许自己编。

@@ -5,7 +5,7 @@ tags: ["memory","openviking","preferences"]
 source: "openviking"
 workspace: "global"
 source_path: "preferences/user/cad绘图临时文件清理规则.md"
-exported: "2026-12-23T14:55:27.312Z"
+exported: "2026-12-30T19:15:02.975Z"
 ---
 - CAD/绘图过程中产生的测试文件、测试图元、临时验证残留，用完即删，不留在交付目录或打开的图纸中。
 - Drawing1.dwg 这类草稿图清空即可。
