@@ -5,7 +5,7 @@ tags: ["memory","openviking","events"]
 source: "openviking"
 workspace: "global"
 source_path: "events/2026/12/18/飞书_lark-cli_配置与激活失败.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 # Summary
 用户批注要求配置飞书；已发起 lark-cli config init --new，提供链接 https://open.feishu.cn/page/cli?user_code=KNZP-FDK3 等待用户在浏览器完成应用配置；随后用户反馈飞书连接激活失败，错误码 FEISHU_PROVISION_FAILED。

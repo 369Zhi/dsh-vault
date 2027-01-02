@@ -5,7 +5,7 @@ tags: ["memory","openviking","entities"]
 source: "openviking"
 workspace: "global"
 source_path: "entities/技术方案/dsh模型选择器数据链路.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 # DSH 模型选择器数据链路
 DSH 客户端模型选择器（picker）的数据链路：ModelCatalogDirectory.load() 调远程 RPC ctx.remote.session.modelCatalog()，仅 status==='ready'&&value!==null 才用缓存，无持久缓存。

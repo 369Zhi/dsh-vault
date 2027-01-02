@@ -5,7 +5,7 @@ tags: ["memory","openviking","entities"]
 source: "openviking"
 workspace: "global"
 source_path: "entities/技术方案/local-memory-hub_本地记忆插件方案.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 # local-memory-hub 本地记忆插件方案
 用户决定建立 local-memory-hub 本地记忆插件，反代聚合现有记忆插件并连接 Obsidian 做备份。

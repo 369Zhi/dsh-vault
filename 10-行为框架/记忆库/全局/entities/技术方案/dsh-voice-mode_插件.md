@@ -5,7 +5,7 @@ tags: ["memory","openviking","entities"]
 source: "openviking"
 workspace: "global"
 source_path: "entities/技术方案/dsh-voice-mode_插件.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 # dsh-voice-mode 插件
 qishuilalala/dsh-voice-mode 是 DSH 全双工语音插件，MIT 许可，★41，v0.7.59（2026-12-23 npm 更新）。

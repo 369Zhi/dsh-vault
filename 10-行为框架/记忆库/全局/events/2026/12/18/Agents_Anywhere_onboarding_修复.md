@@ -5,7 +5,7 @@ tags: ["memory","openviking","events"]
 source: "openviking"
 workspace: "global"
 source_path: "events/2026/12/18/Agents_Anywhere_onboarding_修复.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 # Summary
 停掉占用 anywhere-cli.exe 的残留进程（PID 3924、21708 及 python 包装进程）后自动重试重装 14 个包，20:21:39 control_connected，20:22:04 达到 ready，现已 running。

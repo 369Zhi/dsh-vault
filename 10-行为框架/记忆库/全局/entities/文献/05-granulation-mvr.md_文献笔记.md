@@ -5,7 +5,7 @@ tags: ["memory","openviking","entities"]
 source: "openviking"
 workspace: "global"
 source_path: "entities/文献/05-granulation-mvr.md_文献笔记.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 # 05-granulation-mvr.md 文献笔记
 蒸发结晶造粒与 MVR 对比的文献笔记文件，覆盖 3 个 Zotero 集合。

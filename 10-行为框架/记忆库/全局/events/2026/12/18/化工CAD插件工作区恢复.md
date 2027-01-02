@@ -5,7 +5,7 @@ tags: ["memory","openviking","events"]
 source: "openviking"
 workspace: "global"
 source_path: "events/2026/12/18/化工CAD插件工作区恢复.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 # Summary
 用户批注要求恢复 D:\化工CAD插件（原目录已不存在，对应“测试”会话约 46.6MB 文件仍完整并挂到 AutoCAD 项目）。以 D:\DSH-NEXT--AutoCAD 为源用 robocopy 复制恢复：239 个文件、32 个子目录、45,532,951 字节，逐文件 SHA-256 校验与源完全一致；源目录保持不动；恢复记录见 D:/DSH-NEXT--zotero/reports/cad-workspace-restore-2026-12-18.md。

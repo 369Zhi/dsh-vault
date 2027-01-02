@@ -5,7 +5,7 @@ tags: ["memory","openviking","profile.md"]
 source: "openviking"
 workspace: "global"
 source_path: "profile.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 # user
 - 化工专业本科应届生（2027届） (as of 2026-12-22)

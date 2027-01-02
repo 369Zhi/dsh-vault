@@ -5,7 +5,7 @@ tags: ["memory","openviking","events"]
 source: "openviking"
 workspace: "global"
 source_path: "events/2026/12/18/OpenViking_处理决定.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 # Summary
 用户同意处理 OpenViking：安装/启动兼容的 openviking-server，或先禁用该插件止损（当时 MCP 离线、离线队列已涨到 181 条）；截至会话结束尚未执行。

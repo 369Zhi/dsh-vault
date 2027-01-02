@@ -5,7 +5,7 @@ tags: ["memory","openviking","events"]
 source: "openviking"
 workspace: "global"
 source_path: "events/2026/12/22/化工CAD插件去重执行.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 # Summary
 2026-11-15，D:\化工CAD插件 去重已按规则执行，删除 94 份副本。

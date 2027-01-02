@@ -5,7 +5,7 @@ tags: ["memory","openviking","events"]
 source: "openviking"
 workspace: "global"
 source_path: "events/2026/12/29/毕业论文全文Markdown完成.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 # Summary
 毕业论文全文 Markdown 已写完，接下来进行自检并转换为符合宁夏理工学院格式的 Word 文档。

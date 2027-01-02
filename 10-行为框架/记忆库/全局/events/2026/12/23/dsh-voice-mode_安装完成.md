@@ -5,7 +5,7 @@ tags: ["memory","openviking","events"]
 source: "openviking"
 workspace: "global"
 source_path: "events/2026/12/23/dsh-voice-mode_安装完成.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 # Summary
 2026-12-23 用户选择安装 dsh-voice-mode@0.7.59，经 rollback 修复 pnpm 最小发布年龄策略问题后安装成功。profile 55 bundles / 31 deps，node_modules\dsh-voice-mode 存在。快照 D:\dsh-backup\profile-desktop-voice-install 保留。首次使用需下载约 160MB 本地中文识别模型。

@@ -5,7 +5,7 @@ tags: ["memory","openviking","preferences"]
 source: "openviking"
 workspace: "global"
 source_path: "preferences/user/api密钥安全红线.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 - API 密钥（sk-xxx、AK/SK）属绝密，只在当前轮内存中使用，禁止写入任何文件、记忆、日志、脚本或版本库。
 - 用完立即清除本地密钥痕迹，回复里只显示脱敏前缀。

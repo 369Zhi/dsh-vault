@@ -5,7 +5,7 @@ tags: ["memory","openviking","events"]
 source: "openviking"
 workspace: "global"
 source_path: "events/2026/12/25/Zotero导入包准备就绪.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 # Summary
 因Zotero写入开关未开，准备了新增候选_23篇.ris导入文件（23条记录，含作者、刊名、年卷期页、DOI、摘要、关键词及PDF附件链接）和新增文献_元数据_clean.json（23条清洗后元数据），待用户开启writeEnabled后导入；用户反馈PDF附件链接少。

@@ -5,7 +5,7 @@ tags: ["memory","openviking","events"]
 source: "openviking"
 workspace: "global"
 source_path: "events/2026/12/18/DSH_新版适配全面审计完成.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 # Summary
 2026-12-18 完成 DSH 0.3.0-rc.3 本机适配全面体检（全程只读），报告写入 D:/DSH-NEXT--zotero/reports/DSH-0.3.0-rc.3-audit-2026-12-18.md。37 个 profile 依赖中 34 通过、3 个 bundle 被跳过（dsh-ops@0.5.8 仅支持到 0.3.0-rc.2、dsh-im-companion@0.2.27 要求 <0.3.0、dsh-decay-memory@0.3.0 本地 tarball 要求 <0.3.0）；26 个旧会话文件全部完整（16 归档 + 10 未归档，附件库 276 对象约 47MB）；D:\dpsk--DSH\im 的 17 个会话中 14 个不在任何 workspace 注册表，5 个靠 dsh-session-mover 挂靠；联络状态：QQ 已连通、微信失败（providerCode=-14）、飞书 lark-cli 未配置、OpenViking MCP 离线（离线队列 125 条）、Agents Anywhere 新 onboarding 因文件占用失败。

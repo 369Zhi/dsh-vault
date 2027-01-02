@@ -5,7 +5,7 @@ tags: ["memory","openviking","entities"]
 source: "openviking"
 workspace: "global"
 source_path: "entities/文献/02-acid-clean.md_文献笔记.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 # 02-acid-clean.md 文献笔记
 酸法文献笔记文件，覆盖 3 个集合共 27 条文献。

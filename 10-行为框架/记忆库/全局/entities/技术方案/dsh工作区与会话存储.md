@@ -5,7 +5,7 @@ tags: ["memory","openviking","entities"]
 source: "openviking"
 workspace: "global"
 source_path: "entities/技术方案/dsh工作区与会话存储.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 # DSH 工作区与会话存储
 DSH 工作区与本地会话文件的存储目录、编码规则与会话映射机制。

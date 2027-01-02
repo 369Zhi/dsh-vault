@@ -5,7 +5,7 @@ tags: ["memory","openviking","entities"]
 source: "openviking"
 workspace: "global"
 source_path: "entities/技术方案/本机cad环境.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 # 本机 CAD 环境与 DSH 桥
 本机唯一安装的 AutoCAD 为 AutoCAD 2025 简体中文，DSH 通过 MCP stdio 桥操作 CAD。

@@ -5,7 +5,7 @@ tags: ["memory","openviking","preferences"]
 source: "openviking"
 workspace: "global"
 source_path: "preferences/user/文献检索导入zotero.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 - 文献检索产物一律直接导入 Zotero（库：D:\文献Zotero，分类「氯化钙毕设」），不要只落 md/xlsx。
 - 新条目按主题归入 01–07 子类。

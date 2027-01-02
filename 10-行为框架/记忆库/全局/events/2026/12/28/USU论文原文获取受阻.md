@@ -5,7 +5,7 @@ tags: ["memory","openviking","events"]
 source: "openviking"
 workspace: "global"
 source_path: "events/2026/12/28/USU论文原文获取受阻.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 # Summary
 用户要求从百度文库等论文托管平台扒 USU 论文原文；移动版文库搜索 10 组关键词均返回无关文档，PC 版文库和百度搜索触发安全验证，123dok、docsity、studocu 被 Cloudflare 拦截；USU 官方馆藏页可读（标题、作者、导师、288 页、4.110 MB）但全文链接需登录，未绕过登录墙。元数据和摘要已存到 D:/文献/03_英文文献/eng-06_USU_2015_metadata.md；误存的登录页 HTML 已移出，临时 headless 浏览器已清理。

@@ -5,7 +5,7 @@ tags: ["memory","openviking","preferences"]
 source: "openviking"
 workspace: "global"
 source_path: "preferences/user/主agent团队定位与分工.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 
 - 用户指定的长期角色：主 agent 团队定位为服务本地电脑（排查/软件安装/监测），不涉及化工方向。

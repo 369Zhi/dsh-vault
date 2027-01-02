@@ -5,7 +5,7 @@ tags: ["memory","openviking","preferences"]
 source: "openviking"
 workspace: "global"
 source_path: "preferences/user/化工cad制图规范.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 - 化工 CAD 绘制（设备布置图、管道、图框标题栏、图层规范、标注比例）按 GB/T 14689 等制图规范与 HG/T 20519 化工工艺图标准执行。
 

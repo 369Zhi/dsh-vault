@@ -5,7 +5,7 @@ tags: ["memory","openviking","events"]
 source: "openviking"
 workspace: "global"
 source_path: "events/2026/12/18/AutoCAD工作区对话故障修复.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 # Summary
 2026-12-18 排查 DSH-NEXT--AutoCAD 工作区对话无法打开：工作区登记的 3 个会话（675728e5…、fb737833…、dd8f7bd3…）数据完好；真正故障是此前 @linxin666/dsh-web-all 升级失败后 @linxin666/dsh-pet 与 @linxin666/dsh-win-bash 被 pnpm 删除，DSH 日志报 ModuleNotFoundError、config reload 失败（2 entries 未激活）；已从 npm 镜像补回两包到 profile 的 node_modules/@linxin666/，plugins.summary 恢复 entries=357、enabled=322、active=322、failed=0；另提醒插件/文件锁问题未完全收尾，重启 DSH 可释放 @napi-rs/keyring 文件锁。

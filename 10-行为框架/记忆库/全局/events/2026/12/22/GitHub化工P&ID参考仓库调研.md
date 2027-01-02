@@ -5,7 +5,7 @@ tags: ["memory","openviking","events"]
 source: "openviking"
 workspace: "global"
 source_path: "events/2026/12/22/GitHub化工P&ID参考仓库调研.md"
-exported: "2026-12-30T19:15:02.975Z"
+exported: "2027-01-02T19:15:03.089Z"
 ---
 # Summary
 2026-11-18 实测 GitHub 上化工 P&ID 参考仓库，结论：GitHub 上没有完整的 HG/T 20519 条文库，规范条文只能回标准原文与《化工工艺设计手册》。
